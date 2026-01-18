@@ -1,0 +1,31 @@
+{
+  "name": "calculadora-horas-colombia",
+  "version": "1.0.0",
+  "description": "Calculadora de horas laborales basada en el salario mínimo de Colombia",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "colombia",
+    "salario-minimo",
+    "calculadora",
+    "horas-laborales"
+  ],
+  "author": "RAPIRED Telecomunicaciones",
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "vite": "^7.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "autoprefixer": "^10.4.23",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18"
+  }
+}
